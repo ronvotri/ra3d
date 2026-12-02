@@ -1,0 +1,15 @@
+RO 3DS CÓ NHẠC VÀ HIỆU ỨNG ÂM THANH
+
+Máy 3DS thật dùng Luma:
+1. Ở HOME, nhấn L + xuống D-Pad + SELECT.
+2. Miscellaneous options > Dump DSP firmware.
+3. Thoát menu, mở lại game; bật Nhạc và Hiệu ứng trong Cài đặt.
+Tệp cần có: GỐC THẺ/3ds/dspfirm.cdc. Chỉ cần làm một lần trên máy.
+
+Azahar: chép dspfirm.cdc từ máy của bạn vào 3ds trong thẻ SD ảo.
+Giữ đủ 32 gói content, đặc biệt audio/music; kiểm tra Volume/Mute.
+Gói Việt hóa không kèm DSP firmware. Không cần chép đè save/cấu hình.
+
+Thẻ ảo kiểm thử đang thiếu DSP firmware; chưa xác nhận âm thanh nghe được.
+Chưa kiểm máy thật vì máy chủ dự án đang sửa.
+Nguồn: https://github.com/LumaTeam/Luma3DS/blob/master/sysmodules/rosalina/source/menus/miscellaneous.c

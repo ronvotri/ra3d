@@ -50,11 +50,11 @@ def build(source,output,tools,accept_update=False):
  binary=stage/'ro3ds.3dsx';binary.write_bytes(translated);cxi=stage/'ro3ds.cxi';cia=output/'cia/RO3DS-VotriValley.cia';cia.parent.mkdir()
  ext='.exe' if sys.platform=='win32' else ''
  subprocess.run([str(tools/('cxitool'+ext)),'-n','RO3DS','-c','CTR-H-R3VV','-t',TITLE,'-s',str(ROOT/'assets/cia-settings.yml'),'-b',str(ROOT/'assets/banner.bnr'),str(binary),str(cxi)],check=True)
- subprocess.run([str(tools/('makerom'+ext)),'-f','cia','-o',str(cia),'-content',str(cxi)+':0:0','-ver','1','-target','t','-ignoresign'],check=True)
+ subprocess.run([str(tools/('makerom'+ext)),'-f','cia','-o',str(cia),'-content',str(cxi)+':0:0','-ver','2','-target','t','-ignoresign'],check=True)
  artifact=inspect_cia(cia);dest=output/'3ds/ro3ds';dest.mkdir(parents=True);shutil.copy2(binary,dest/'ro3ds.3dsx')
- manifest=dict(version='RO3DS-0.128-VV-0.1-TEST',source_sha256=sha(raw),catalog_sha256=sha((ROOT/'localization/vi.json').read_bytes()),text=text_report,font=font_report,icon_metadata_updated=True,artifacts=[artifact,dict(file='3ds/ro3ds/ro3ds.3dsx',size=len(translated),sha256=sha(translated))],input_untouched=source.read_bytes()==raw,romfs_unchanged=True,save_settings_path='/3ds/ro3ds',save_settings_included=False,hardware_tested=False,fully_reviewed=False)
+ manifest=dict(version='RO3DS-0.128-VV-0.2-EDITORIAL',source_sha256=sha(raw),catalog_sha256=sha((ROOT/'localization/vi.json').read_bytes()),text=text_report,font=font_report,icon_metadata_updated=True,artifacts=[artifact,dict(file='3ds/ro3ds/ro3ds.3dsx',size=len(translated),sha256=sha(translated))],input_untouched=source.read_bytes()==raw,romfs_unchanged=True,save_settings_path='/3ds/ro3ds',save_settings_included=False,hardware_tested=False,fully_reviewed=False,source_text_editorial_review=True,audio_requires_sd_dsp_firmware=True)
  (output/'BUILD-INFO.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
- for name in ('HUONG-DAN.txt','LOG-CAP-NHAT.txt'):shutil.copy2(ROOT/'docs'/name,output/name)
+ for name in ('HUONG-DAN.txt','LOG-CAP-NHAT.txt','AM-THANH.txt'):shutil.copy2(ROOT/'docs'/name,output/name)
  (output/'SHA256SUMS.txt').write_text(artifact['sha256']+'  cia/'+cia.name+'\n'+sha(translated)+'  3ds/ro3ds/ro3ds.3dsx\n')
  print(json.dumps(dict(cia=str(cia),strings=text_report['translated_strings'],hardware_tested=False),ensure_ascii=False));return manifest
 

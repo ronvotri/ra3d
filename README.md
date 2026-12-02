@@ -2,7 +2,7 @@
 
 Bộ CIA và công cụ áp Việt hóa cho RO 3DS 0.128 do người dùng cung cấp. Tác giả chỉ chia sẻ binary; repository không có mã nguồn engine, game hoặc gói content.
 
-VV-0.1 là bản thử nghiệm: catalog 7.428 mục, 7.426 chuỗi thay đổi và 12.440 tham chiếu được chuyển hướng. Có 475 mục chỉnh thủ công và 6.953 mục nháp VinAI chưa rà. Không nhận là bản Việt hóa hoàn chỉnh hoặc đã kiểm máy thật.
+VV-0.2 có 9.022 mục catalog, áp 8.991 chuỗi và chuyển hướng 15.078 tham chiếu. Toàn bộ nháp dịch máy cũ đã được Codex đối chiếu nguồn, sửa nghĩa và thống nhất thuật ngữ; bổ sung menu, vật phẩm, kỹ năng và lời thoại còn thiếu. Đây là rà soát hỗ trợ bằng AI, chưa phải nghiệm thu của người dịch hoặc kiểm toàn bộ cảnh. Chưa kiểm máy thật.
 
 ## Cài và build
 
@@ -18,4 +18,4 @@ Builder mặc định chỉ nhận SHA256 của 0.128 đã kiểm. Bản game m�
 
 Chuỗi UTF-8 được đặt sau BSS gốc, chỉ thay relocation thật; giữ ROMFS nhúng và 32 gói content. Font DejaVu riêng nạp vào linear memory, không đổi font hệ thống/NAND. Không cam kết mọi update của tác giả giữ binary tương thích.
 
-**Việt hóa bởi Votri Valley**. Ragnarok và game/tài nguyên gốc thuộc các tác giả/chủ sở hữu tương ứng. Dự án không chính thức. Xem metadata/validation-vv01.json để biết giới hạn kiểm thử.
+**Việt hóa bởi Votri Valley**. Ragnarok và game/tài nguyên gốc thuộc các tác giả/chủ sở hữu tương ứng. Dự án không chính thức. Xem metadata/validation-vv02.json để biết giới hạn kiểm thử.

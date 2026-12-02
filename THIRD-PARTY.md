@@ -15,6 +15,6 @@ Python 3.12.10 embedded Windows 64-bit lấy từ python.org; giữ LICENSE.txt 
 
 ## Hỗ trợ dịch cục bộ
 
-6.953 mục hiện là bản nháp VinAI chạy cục bộ, chưa được người dịch rà. Mô hình `vinai/vinai-translate-en2vi-v2`, revision `82f8c91bd22e82085186b45a8a76373f5a79f667`, AGPL-3.0; không phân phối trọng số. Ghi công Nguyen và cộng sự, *A Vietnamese-English Neural Machine Translation System*, INTERSPEECH 2022. Nguồn: https://github.com/VinAIResearch/VinAI_Translate và https://huggingface.co/vinai/vinai-translate-en2vi-v2 .
+VV-0.1 từng có 6.953 mục nháp VinAI chạy cục bộ. VV-0.2 đã đối chiếu nguồn và biên tập bằng Codex; chưa có nghiệm thu của người dịch. Mô hình `vinai/vinai-translate-en2vi-v2`, revision `82f8c91bd22e82085186b45a8a76373f5a79f667`, AGPL-3.0; không phân phối trọng số. Ghi công Nguyen và cộng sự, *A Vietnamese-English Neural Machine Translation System*, INTERSPEECH 2022. Nguồn: https://github.com/VinAIResearch/VinAI_Translate và https://huggingface.co/vinai/vinai-translate-en2vi-v2 .
 
-Chuỗi Tây Ban Nha dùng bước trung gian Helsinki-NLP/opus-mt-es-en revision `c96e2c5399ebfae4fc43d9669556b9afa74bb69d` (Apache-2.0), chỉ suy luận cục bộ, không kèm mô hình: https://huggingface.co/Helsinki-NLP/opus-mt-es-en . Có 475 mục chỉnh thủ công ghi công Votri Valley. Các số trên là số mục catalog, không phải chứng nhận mọi màn hình đã dịch/kiểm thử.
+Chuỗi Tây Ban Nha dùng bước trung gian Helsinki-NLP/opus-mt-es-en revision `c96e2c5399ebfae4fc43d9669556b9afa74bb69d` (Apache-2.0), chỉ suy luận cục bộ, không kèm mô hình: https://huggingface.co/Helsinki-NLP/opus-mt-es-en . VV-0.2 có 446 mục ghi công Votri Valley và 8.576 mục ghi công Votri Valley / Codex editorial. Các số trên là số mục catalog, không phải chứng nhận mọi màn hình đã dịch/kiểm thử.

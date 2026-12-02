@@ -14,7 +14,7 @@ TOKENS=re.compile(r'%(?:\d+\$)?[-+ #0]*(?:\d+|\*)?(?:\.(?:\d+|\*))?(?:hh|ll|[hlj
 def format_matches(s):
  for m in TOKENS.finditer(s):
   # Natural labels such as "30 % against Ghost" are not printf formats.
-  if re.search(r'\d\s*$',s[:m.start()]) and re.match(r'%\s+[^\W\d_]{2,}',s[m.start():]):continue
+  if re.search(r'\d\s*$',s[:m.start()]) and re.match(r'%\s+(?:[^\W\d_]{2,}|a\b)',s[m.start():]):continue
   yield m
 
 def format_tokens(s):return [m.group() for m in format_matches(s)]

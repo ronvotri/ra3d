@@ -1,4 +1,4 @@
-RO 3DS - VIỆT HÓA BỞI VOTRI VALLEY - VV-0.1 TEST
+RO 3DS - VIỆT HÓA BỞI VOTRI VALLEY - VV-0.2
 
 1. Giải nén toàn bộ gói ra một thư mục trên Windows 64-bit.
 2. Bỏ ro3ds.3dsx GỐC của RO 3DS 0.128 vào thư mục GOC.
@@ -10,4 +10,4 @@ Sao lưu save trước. Không xóa content/save/cấu hình cũ, không gỡ ga
 Không cần cài Python, không tải/dịch online. Gói này không chứa game gốc.
 Bản mới của tác giả chưa được kiểm sẽ DỪNG và tạo báo cáo, không sửa file gốc.
 Catalog Việt hóa tái dùng được; binary mới vẫn cần đối chiếu và kiểm thử.
-Bản thử nghiệm: hội thoại/mô tả còn dịch máy cần rà; chưa kiểm máy 3DS thật.
+Đã rà lại phần dịch máy; chưa kiểm hết cảnh/máy thật. Âm thanh: docs/AM-THANH.txt.

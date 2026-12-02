@@ -1,4 +1,4 @@
-RAGNAROK RO 3DS 0.128 - VIỆT HÓA BỞI VOTRI VALLEY - VV-0.1 TEST
+RAGNAROK RO 3DS 0.128 - VIỆT HÓA BỞI VOTRI VALLEY - VV-0.2
 
 1. Cần bộ game gốc 0.128 với đủ 32 file trong 3ds/ro3ds/content.
 2. Sao lưu save/kho đồ/cấu hình đang có trên thẻ.
@@ -9,5 +9,5 @@ RAGNAROK RO 3DS 0.128 - VIỆT HÓA BỞI VOTRI VALLEY - VV-0.1 TEST
 Giữ nguyên thư mục content và save/cấu hình cũ. Không cần Homebrew Launcher.
 Chưa có bộ gốc: chép thư mục 3ds của game gốc vào thẻ trước, rồi chép gói này.
 Nếu thấy tiếng Anh: vào Cài đặt > Ngôn ngữ, chọn Tiếng Việt.
-Bản thử nghiệm: còn câu dịch máy cần rà và nội dung/tên riêng giữ bản gốc.
+Đã rà lại phần dịch máy; giữ tên riêng phù hợp. Mất tiếng: xem AM-THANH.txt.
 Đã kiểm khởi động/font trong giả lập; chưa kiểm trên máy thật/chơi hết game.

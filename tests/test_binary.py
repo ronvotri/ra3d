@@ -35,6 +35,7 @@ class RelocationSafety(unittest.TestCase):
   with self.assertRaises((ValueError,struct.error)):Binary(fixture()[:65])
  def test_natural_percentage_does_not_create_a_printf_argument(self):
   self.assertEqual(format_tokens('30 % against Ghost'),[])
+  self.assertEqual(format_tokens('Dano +40% a Holy'),[])
   self.assertEqual(format_tokens('Item %s: %u%%'),['%s','%u','%%'])
  def test_changed_numeric_effect_is_rejected(self):
   with self.assertRaisesRegex(ValueError,'Numeric'):Binary(fixture('Gain 5 ATK')).apply(catalog('Gain 5 ATK','Tăng 6 ATK'))

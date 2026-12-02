@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-03",
+  "version": "RO3DS-0.128-VV-0.2-EDITORIAL",
+  "catalog_entries": 9022,
+  "changed_strings": 8991,
+  "redirected_references": 15078,
+  "machine_draft_markers_remaining": 0,
+  "source_editorial_review": "Codex-assisted; no human acceptance",
+  "fully_reviewed": false,
+  "tests_passed": 10,
+  "font_glyphs": 312,
+  "translation_missing_glyphs": 0,
+  "original_binary_hash_unchanged": true,
+  "all_32_original_content_hashes_unchanged": true,
+  "portable_windows_end_to_end": true,
+  "portable_cxi_3dsx_match": true,
+  "cia_installed_in_isolated_azahar": true,
+  "installed_content_matches_cxi": true,
+  "final_cia_started_by_emulator": true,
+  "emulator": "Azahar 2126.2",
+  "observed_pre_compact_label_screens": [
+    "Vietnamese main menu",
+    "character selection: copied Ron level 2",
+    "training entrance map",
+    "inventory empty grid and tabs",
+    "skill list: basic skills, play dead, first aid"
+  ],
+  "compact_labels": "Shortened after observed engine ellipsis; final glyph coverage checked, final full scene visual verification pending",
+  "existing_save_copy_loaded": true,
+  "original_save_modified": false,
+  "unknown_source_rejected": true,
+  "audio_pcm_assets_indexed": 803,
+  "emulator_dspfirm_present": false,
+  "audible_audio_verified": false,
+  "hardware_tested": false,
+  "full_playthrough": false,
+  "party_tested": false,
+  "remaining_checks": [
+    "Full scene-by-scene dialogue and item/skill description wrapping",
+    "Audible audio with own-console DSP firmware",
+    "Physical New 3DS FBI install-over, HOME launch, save/load and party"
+  ]
+}
