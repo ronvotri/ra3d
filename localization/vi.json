@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "credit": "Việt hóa bởi Votri Valley",
+  "strings": [
+    {
+      "id": "b61eda6f4b63d533dc50c276c01d55133d6c4b6ad088afd86d31e39d15ddf609",
+      "translation": "Chơi",
+      "status": "translated",
+      "context": "UI prototype - native rendering not yet checked"
+    },
+    {
+      "id": "436e61016e26fcb773b9725745cbbf0afe7f001ea26041a814a7712c2925c442",
+      "translation": "Chơi",
+      "status": "translated",
+      "context": "UI prototype - native rendering not yet checked"
+    },
+    {
+      "id": "93fffbf7ce799f33fad9caff872294abcb4af5caf558cdd879ec5140ad674256",
+      "translation": "Thoát",
+      "status": "translated",
+      "context": "UI prototype - native rendering not yet checked"
+    },
+    {
+      "id": "d17d84a604994b722db37b35860b1ac7e8d9e43e725d0eb50702a9f7228a2999",
+      "translation": "Thoát",
+      "status": "translated",
+      "context": "UI prototype - native rendering not yet checked"
+    },
+    {
+      "id": "b3eb37acb66ba4bbe8fb1ba296815daf194be94f5a5fb50dab2fb5e4a57ba29e",
+      "translation": "Thoát",
+      "status": "translated",
+      "context": "UI prototype - native rendering not yet checked"
+    },
+    {
+      "id": "74a883a037bc227f91891ab654a753d3a99f31ab06ae5b5d2b6e594a692b41f8",
+      "translation": "Cài đặt",
+      "status": "translated",
+      "context": "UI prototype - native rendering not yet checked"
+    },
+    {
+      "id": "d0db8b5e364b6989e4b8f38a2b3846b87d99a51c1592ebf35d21cc66405a8e39",
+      "translation": "Tùy chọn",
+      "status": "translated",
+      "context": "UI prototype - native rendering not yet checked"
+    },
+    {
+      "id": "81db3b5709d0ba95fdf0ec7929ed21885a2776e47070b58c2f73bf0a2ed10e5d",
+      "translation": "Tùy chọn",
+      "status": "translated",
+      "context": "UI prototype - native rendering not yet checked"
+    },
+    {
+      "id": "a4fe65264ef7dbb38d104b1e81eb3350f3142f3d16f32bdec39b1d9b42c1b8d1",
+      "translation": "Ngôn ngữ",
+      "status": "translated",
+      "context": "UI prototype - native rendering not yet checked"
+    },
+    {
+      "id": "7ae9d418353b399fa1d9404c5187943c0be487ffa9c952b6dbb7dee8d17610d5",
+      "translation": "Ngôn ngữ",
+      "status": "translated",
+      "context": "UI prototype - native rendering not yet checked"
+    },
+    {
+      "id": "ba118bf7fc9c1aedc1edb28a0aa86e0b43b681f222af6616e13c43be87815b06",
+      "translation": "Tiếng Việt",
+      "status": "translated",
+      "context": "UI prototype - native rendering not yet checked"
+    }
+  ]
+}

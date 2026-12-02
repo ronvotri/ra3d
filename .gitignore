@@ -1,0 +1,11 @@
+/work/
+/dist/
+/_private/
+/external/
+*.3dsx
+*.romfs
+*.cia
+*.cxi
+*.smdh
+__pycache__/
+*.pyc
