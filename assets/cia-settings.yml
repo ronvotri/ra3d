@@ -1,0 +1,9 @@
+General:
+  TitleType: Application
+  SystemMode: 64M
+  NewSystemMode: 124M
+  NewSpeedup: true
+  StackSize: 0x80000
+  MainPriority: 48
+  HandleTblSize: 512
+  CompressCode: true

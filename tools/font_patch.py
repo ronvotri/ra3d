@@ -17,9 +17,12 @@ def sections(path):
  return out
 
 def locate(binary,obj,function):
- ss=sections(obj);key='.text.'+function;t=ss[key];rel=ss.get('.rel'+key,b'');mask=set()
- for i in range(0,len(rel),8):
-  off,info=struct.unpack_from('<2I',rel,i);mask.update(range(off,off+4))
+ if obj.suffix=='.json':
+  entry=json.loads(obj.read_text())['functions'][function];t=bytes.fromhex(entry['bytes_hex']);mask=set(entry['masked_offsets'])
+ else:
+  ss=sections(obj);key='.text.'+function;t=ss[key];rel=ss.get('.rel'+key,b'');mask=set()
+  for i in range(0,len(rel),8):
+   off,info=struct.unpack_from('<2I',rel,i);mask.update(range(off,off+4))
  spans=[];start=0
  for i in range(len(t)+1):
   if i==len(t) or i in mask:

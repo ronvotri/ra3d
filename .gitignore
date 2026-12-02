@@ -9,3 +9,9 @@
 *.smdh
 __pycache__/
 *.pyc
+/runtime/
+/bin/
+/GOC/
+/CHEP_VAO_THE_*/
+/*.update-review.json
+/LOI-BUILD.txt

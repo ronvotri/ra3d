@@ -1,0 +1,21 @@
+RO 3DS 0.128 - VV-0.1 TEST - 03/12/2026
+Việt hóa bởi Votri Valley
+
+- Tạo CIA để cài qua FBI và mở từ HOME, dùng cùng thư mục dữ liệu/save gốc.
+- Catalog tiếng Việt tách riêng; ID SHA256 theo chuỗi nguồn để tái dùng khi update.
+- Font riêng có dấu tiếng Việt, nạp riêng cho game; không đổi font hệ thống/NAND.
+- Menu và một số chỉ dẫn được chỉnh thủ công. Hội thoại/mô tả có bản dịch máy
+  VinAI và còn cần rà; đây chưa phải bản dịch hoàn chỉnh đã nghiệm thu.
+- Giữ nguyên các biến printf, số liệu, tọa độ và ROMFS nhúng; không sửa 32 gói content.
+- Khi có bản mới, công cụ đối chiếu và báo mục mới/mất; cần build/test lại.
+  Không cam kết chép đè bản gốc của tác giả sẽ tự giữ Việt hóa.
+
+Repository công cụ/bản dịch: https://github.com/ronvotri/ra3d
+Không có mã nguồn engine của tác giả; không phát hành dữ liệu game trong repo.
+Chưa kiểm máy thật, party, save/load đầy đủ hoặc chơi hết game.
+
+Kiểm tra trước khi đóng gói: 7.428 mục catalog, 7.426 chuỗi thay đổi;
+475 mục thủ công, 6.953 mục nháp máy chưa rà. Chặn nhận dạng định dạng/party
+khỏi bản dịch sau khi thử nghiệm phát hiện và sửa lỗi đọc content.index.
+Font 312 glyph, có dấu và ký hiệu giới tính. 10 kiểm thử tự động đạt.
+Bộ Windows offline đã tạo cùng CXI/3DSX với bản cài sẵn.

@@ -1,0 +1,12 @@
+{
+  "python_version": "3.12.10",
+  "python_archive_sha256": "4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3",
+  "cxitool_upstream_commit": "26a73b75d37db9c5be2e6ea172ddfc0c6f278bea",
+  "makerom_version": "0.19.0",
+  "files": {
+    "bin/cxitool.exe": "d32777ac3db4514c3bf778734832b28626e089cd9397205ffab18179078e30ba",
+    "bin/makerom.exe": "4cf0431e7c0a4fa82c85863e9f9411b120d9d7b208cb2b9a074a28ae02d3a787",
+    "CXXITOOL-SOURCE.zip": "9b1510ce6e9f7826d7f444bc5f03d6714306f07e729df2d69da38debde36dfea",
+    "MAKEROM-SOURCE.zip": "fedd50988ea86b85786da2ea07ee6927673a187265a3cada8c9ee74abf954980"
+  }
+}

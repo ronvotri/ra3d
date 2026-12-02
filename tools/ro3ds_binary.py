@@ -11,6 +11,19 @@ def text_id(s):return hashlib.sha256(s.encode('utf-8')).hexdigest()
 def sha(b):return hashlib.sha256(b).hexdigest()
 TOKENS=re.compile(r'%(?:\d+\$)?[-+ #0]*(?:\d+|\*)?(?:\.(?:\d+|\*))?(?:hh|ll|[hljztL])?[diuoxXfFeEgGaAcspn%]')
 
+def format_matches(s):
+ for m in TOKENS.finditer(s):
+  # Natural labels such as "30 % against Ghost" are not printf formats.
+  if re.search(r'\d\s*$',s[:m.start()]) and re.match(r'%\s+[^\W\d_]{2,}',s[m.start():]):continue
+  yield m
+
+def format_tokens(s):return [m.group() for m in format_matches(s)]
+
+def numeric_tokens(s):
+ parts=[];last=0
+ for m in format_matches(s):parts.append(s[last:m.start()]);last=m.end()
+ parts.append(s[last:]);return re.findall(r'\d+(?:[.,]\d+)*',''.join(parts))
+
 class Binary:
  def __init__(self,b):
   self.b=bytes(b)
@@ -61,8 +74,10 @@ class Binary:
    ident=entry['id'];s=entry['translation']
    if ident not in rows:missing.append(ident);continue
    original=rows[ident]['source']
+   if original.startswith(('RO3DS','sdmc:','romfs:','https://','http://')):raise ValueError('Protected technical identifier: '+original)
    if not s or '\0' in s or unicodedata.normalize('NFC',s)!=s:raise ValueError('Invalid NFC translation '+ident)
-   if Counter(TOKENS.findall(s))!=Counter(TOKENS.findall(original)):raise ValueError('Printf placeholders changed: '+original)
+   if Counter(format_tokens(s))!=Counter(format_tokens(original)):raise ValueError('Printf placeholders changed: '+original)
+   if Counter(numeric_tokens(s))!=Counter(numeric_tokens(original)):raise ValueError('Numeric constants changed: '+original)
    if s==original:continue
    if s not in pool_offsets:
     pool_offsets[s]=len(pool);pool.extend(s.encode('utf-8')+b'\0')

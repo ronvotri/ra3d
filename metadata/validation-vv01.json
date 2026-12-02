@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-03",
+  "version": "RO3DS-0.128-VV-0.1-TEST",
+  "catalog_entries": 7428,
+  "changed_strings": 7426,
+  "redirected_references": 12440,
+  "manual_entries": 475,
+  "machine_draft_entries": 6953,
+  "fully_reviewed": false,
+  "tests_passed": 10,
+  "font_glyphs": 312,
+  "translation_missing_glyphs": 0,
+  "original_binary_hash_unchanged": true,
+  "all_32_original_content_hashes_unchanged": true,
+  "portable_windows_end_to_end": true,
+  "portable_cxi_3dsx_match": true,
+  "cia_installed_in_isolated_azahar": true,
+  "installed_content_matches_cxi": true,
+  "installed_cia_booted_to_menu": true,
+  "emulator": "Azahar 2126.2",
+  "observed_screens": [
+    "Vietnamese main menu",
+    "character selection",
+    "character creation with male/female symbols and corrected title"
+  ],
+  "protected_protocol_identifiers_removed": 3,
+  "unknown_source_rejected": true,
+  "hardware_tested": false,
+  "full_playthrough": false,
+  "party_tested": false,
+  "existing_save_compatibility_tested": false
+}

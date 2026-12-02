@@ -1,0 +1,13 @@
+RO 3DS - VIỆT HÓA BỞI VOTRI VALLEY - VV-0.1 TEST
+
+1. Giải nén toàn bộ gói ra một thư mục trên Windows 64-bit.
+2. Bỏ ro3ds.3dsx GỐC của RO 3DS 0.128 vào thư mục GOC.
+3. Bấm AP-VIET-HOA.cmd, đợi báo XONG.
+4. Chép 3ds và cia trong CHEP_VAO_THE... vào GỐC thẻ.
+5. Giữ đủ content của game gốc; mở FBI cài CIA, về HOME mở game.
+
+Sao lưu save trước. Không xóa content/save/cấu hình cũ, không gỡ game khi update.
+Không cần cài Python, không tải/dịch online. Gói này không chứa game gốc.
+Bản mới của tác giả chưa được kiểm sẽ DỪNG và tạo báo cáo, không sửa file gốc.
+Catalog Việt hóa tái dùng được; binary mới vẫn cần đối chiếu và kiểm thử.
+Bản thử nghiệm: hội thoại/mô tả còn dịch máy cần rà; chưa kiểm máy 3DS thật.

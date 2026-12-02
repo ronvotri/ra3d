@@ -1,0 +1,52 @@
+{
+  "version": "RO3DS-0.128-VV-0.1-TEST",
+  "source_sha256": "0df437062a423f3649d9e40c2768cfbf9207e8ad5c41a3db9453c3a1b3c22539",
+  "catalog_sha256": "24947d739b42a3adf4b2877eb3152079a0fd140dc02c4cdad0032d34a62a2d24",
+  "text": {
+    "source_sha256": "0df437062a423f3649d9e40c2768cfbf9207e8ad5c41a3db9453c3a1b3c22539",
+    "target_sha256": "ae34eea4dfb62787d909c803fdee900b6777298ef5606240a86d46225a3d6464",
+    "translated_strings": 7426,
+    "redirected_references": 12440,
+    "missing_catalog_ids": [],
+    "pool_bytes": 263287,
+    "original_bss_bytes": 289828,
+    "romfs_unchanged": true,
+    "icon_unchanged": true,
+    "relocation_strategy": "materialize original BSS, append pool beyond original BSS end, redirect only typed relocation entries",
+    "hardware_tested": false
+  },
+  "font": {
+    "source_sha256": "ae34eea4dfb62787d909c803fdee900b6777298ef5606240a86d46225a3d6464",
+    "target_sha256": "e6e6e63a72444b56ccb2e7c70ce74711ed9aa5fd9a665636f63fbc0bdcb992e1",
+    "font_sha256": "a17584398e6671c58f21e7e3b9dc4f456f8c39fddd5fa06e64408c7674ca1e23",
+    "font_bytes": 526640,
+    "font_ensure_offset": 2873856,
+    "linear_allocator_offset": 2867036,
+    "matched_function_fingerprint": "d817110124fcc9b4f70f041d07a6c0c34b66d8101fc1dc0c4f1bb32e7b025526",
+    "gpu_linear_font_allocation": true,
+    "system_font_or_nand_modified": false,
+    "romfs_unchanged": true,
+    "hardware_tested": false
+  },
+  "icon_metadata_updated": true,
+  "artifacts": [
+    {
+      "file": "RO3DS-VotriValley.cia",
+      "size": 55558080,
+      "sha256": "24cbf042cbe2e3604bf64e1c47567d3b7fac2466e86cf97ea740dca191e407d5",
+      "title_id": "000400000F565700",
+      "content_size": 55528448
+    },
+    {
+      "file": "3ds/ro3ds/ro3ds.3dsx",
+      "size": 58714804,
+      "sha256": "5a4862aa90b9259c90eb30475e33578fb0a0dd7c0f21add17af2baa62833acbb"
+    }
+  ],
+  "input_untouched": true,
+  "romfs_unchanged": true,
+  "save_settings_path": "/3ds/ro3ds",
+  "save_settings_included": false,
+  "hardware_tested": false,
+  "fully_reviewed": false
+}
