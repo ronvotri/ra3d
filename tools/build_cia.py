@@ -17,7 +17,7 @@ def inspect_cia(path):
  if title!=int(TITLE,16):raise ValueError('CIA Title ID changed')
  return dict(file=path.name,size=len(b),sha256=sha(b),title_id=TITLE,content_size=content_size)
 
-def update_smdh(b):
+def update_smdh(b,version):
  out=bytearray(b);x=Binary(b);o=x.icon_off
  if out[o:o+4]!=b'SMDH':raise ValueError('Missing SMDH')
  def field(text,bytesize):
@@ -26,7 +26,7 @@ def update_smdh(b):
   return data+bytes(bytesize-len(data))
  for lang in range(16):
   at=o+8+lang*512
-  out[at:at+512]=field('RO 3DS Viet hoa',128)+field('Ragnarok 3DS 0.128 - Viet hoa boi Votri Valley',256)+field('RO3DS / Votri Valley',128)
+  out[at:at+512]=field('RO 3DS Viet hoa',128)+field('Ragnarok 3DS '+version+' - Viet hoa boi Votri Valley',256)+field('RO3DS / Votri Valley',128)
  return bytes(out)
 
 def build(source,output,tools,accept_update=False):
@@ -44,15 +44,16 @@ def build(source,output,tools,accept_update=False):
  translated,text_report=Binary(raw).apply(catalog)
  template=ROOT/'metadata/libctru-2.7.0-fingerprints.json'
  font=(ROOT/'assets/vietnamese.bcfnt').read_bytes();translated,font_report=apply_font(translated,font,template,template)
- translated=update_smdh(translated)
+ source_version=support.get('versions',{}).get(sha(raw),'unknown-reviewed')
+ translated=update_smdh(translated,source_version)
  x=Binary(raw);y=Binary(translated);assert raw[x.romfs_off:]==translated[y.romfs_off:]
  output.mkdir(parents=True);stage=output/'build';stage.mkdir()
  binary=stage/'ro3ds.3dsx';binary.write_bytes(translated);cxi=stage/'ro3ds.cxi';cia=output/'cia/RO3DS-VotriValley.cia';cia.parent.mkdir()
  ext='.exe' if sys.platform=='win32' else ''
  subprocess.run([str(tools/('cxitool'+ext)),'-n','RO3DS','-c','CTR-H-R3VV','-t',TITLE,'-s',str(ROOT/'assets/cia-settings.yml'),'-b',str(ROOT/'assets/banner.bnr'),str(binary),str(cxi)],check=True)
- subprocess.run([str(tools/('makerom'+ext)),'-f','cia','-o',str(cia),'-content',str(cxi)+':0:0','-ver','2','-target','t','-ignoresign'],check=True)
+ subprocess.run([str(tools/('makerom'+ext)),'-f','cia','-o',str(cia),'-content',str(cxi)+':0:0','-ver','3','-target','t','-ignoresign'],check=True)
  artifact=inspect_cia(cia);dest=output/'3ds/ro3ds';dest.mkdir(parents=True);shutil.copy2(binary,dest/'ro3ds.3dsx')
- manifest=dict(version='RO3DS-0.128-VV-0.2-EDITORIAL',source_sha256=sha(raw),catalog_sha256=sha((ROOT/'localization/vi.json').read_bytes()),text=text_report,font=font_report,icon_metadata_updated=True,artifacts=[artifact,dict(file='3ds/ro3ds/ro3ds.3dsx',size=len(translated),sha256=sha(translated))],input_untouched=source.read_bytes()==raw,romfs_unchanged=True,save_settings_path='/3ds/ro3ds',save_settings_included=False,hardware_tested=False,fully_reviewed=False,source_text_editorial_review=True,audio_requires_sd_dsp_firmware=True)
+ manifest=dict(version='RO3DS-'+source_version+'-VV-0.3-ICONS',source_sha256=sha(raw),catalog_sha256=sha((ROOT/'localization/vi.json').read_bytes()),text=text_report,font=font_report,icon_metadata_updated=True,artifacts=[artifact,dict(file='3ds/ro3ds/ro3ds.3dsx',size=len(translated),sha256=sha(translated))],input_untouched=source.read_bytes()==raw,romfs_unchanged=True,save_settings_path='/3ds/ro3ds',save_settings_included=False,hardware_tested=False,fully_reviewed=False,source_text_editorial_review=True,audio_requires_sd_dsp_firmware=True)
  (output/'BUILD-INFO.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  for name in ('HUONG-DAN.txt','LOG-CAP-NHAT.txt','AM-THANH.txt'):shutil.copy2(ROOT/'docs'/name,output/name)
  (output/'SHA256SUMS.txt').write_text(artifact['sha256']+'  cia/'+cia.name+'\n'+sha(translated)+'  3ds/ro3ds/ro3ds.3dsx\n')

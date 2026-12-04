@@ -1,13 +1,11 @@
-RAGNAROK RO 3DS 0.128 - VIỆT HÓA BỞI VOTRI VALLEY - VV-0.2
+RAGNAROK 0.129.1 - VV-0.3 - VIỆT HÓA BỞI VOTRI VALLEY
 
-1. Cần bộ game gốc 0.128 với đủ 32 file trong 3ds/ro3ds/content.
-2. Sao lưu save/kho đồ/cấu hình đang có trên thẻ.
-3. Chép 3ds và cia trong gói Việt hóa vào GỐC thẻ, chọn thay tệp.
-4. Mở FBI > SD > cia > RO3DS-VotriValley.cia > Install CIA.
-5. Về HOME mở RO 3DS Viet hoa, chọn Chơi. Không gỡ game khi update.
+1. Sao lưu save trên thẻ trước khi cập nhật.
+2. Chép thư mục 3ds và cia trong gói vào GỐC thẻ, chọn thay tệp.
+3. FBI > SD > cia > RO3DS-VotriValley.cia > Install CIA.
+4. Về HOME mở game. Không gỡ game khi update.
 
-Giữ nguyên thư mục content và save/cấu hình cũ. Không cần Homebrew Launcher.
-Chưa có bộ gốc: chép thư mục 3ds của game gốc vào thẻ trước, rồi chép gói này.
-Nếu thấy tiếng Anh: vào Cài đặt > Ngôn ngữ, chọn Tiếng Việt.
-Đã rà lại phần dịch máy; giữ tên riêng phù hợp. Mất tiếng: xem AM-THANH.txt.
-Đã kiểm khởi động/font trong giả lập; chưa kiểm trên máy thật/chơi hết game.
+Giữ nguyên content, save, kho đồ và cấu hình cũ. Không cần chép lại 32 gói content.
+Chưa có game: chép 3ds của bộ gốc 0.129.1 vào thẻ trước, rồi chép gói Việt hóa.
+Nếu thấy tiếng Anh: Cài đặt > Ngôn ngữ > Tiếng Việt.
+Mất tiếng: xem AM-THANH.txt. Chưa kiểm máy thật/chơi hết game.

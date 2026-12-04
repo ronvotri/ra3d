@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-04",
+  "version": "RO3DS-0.129.1-VV-0.3-ICONS",
+  "source_sha256": "12d0cdc551575523968816e0eb232674eb22171e5d564253822f25e34ab2da8b",
+  "catalog_entries": 9023,
+  "changed_strings": 8992,
+  "redirected_references": 15099,
+  "retained_prior_translation_ids": 9022,
+  "new_translated_labels": 1,
+  "source_changes": {
+    "external_packages_changed": 0,
+    "external_packages_unchanged": 32,
+    "embedded_files_changed": [
+      {
+        "path": "content.index",
+        "old_size": 9941,
+        "new_size": 9943
+      },
+      {
+        "path": "ui/icons.t3x",
+        "old_size": 407905,
+        "new_size": 429601
+      }
+    ],
+    "embedded_files_unchanged": 2369
+  },
+  "author_changelog": [
+    "Skill/item/equipment icons",
+    "Ayothaya bestiary drops"
+  ],
+  "author_changelog_scope": "LEEME statement; binary-only release, not all fixes independently exercised",
+  "font_fingerprint_matches": true,
+  "translation_missing_glyphs": 0,
+  "tests_passed": 10,
+  "original_archives_preserved": true,
+  "all_32_content_hashes_unchanged": true,
+  "portable_windows_end_to_end": true,
+  "portable_cxi_3dsx_match": true,
+  "cia_install_over_previous_profile": true,
+  "installed_content_matches_cxi": true,
+  "final_cia_boot_log_program_id": "000400000F565700",
+  "observed_candidate_screens": [
+    "Vietnamese main menu",
+    "old Ron character selection",
+    "old Ron loaded in training map",
+    "skill icons with Vietnamese names"
+  ],
+  "final_delta_after_visual_check": "Two equipment labels shortened from Trang bị to Mặc; final CIA reinstalled and booted by CLI",
+  "save_path": "/3ds/ro3ds",
+  "title_id": "000400000F565700",
+  "hardware_tested": false,
+  "full_playthrough": false,
+  "ayothaya_drops_gameplay_tested": false,
+  "all_icons_gameplay_tested": false,
+  "audible_audio_verified": false
+}

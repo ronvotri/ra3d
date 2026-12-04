@@ -1,17 +1,16 @@
-RO 3DS 0.128 - VV-0.2 EDITORIAL - 03/12/2026
+RAGNAROK 0.129.1 - VV-0.3 - 04/12/2026
 Việt hóa bởi Votri Valley
 
-- Đối chiếu toàn bộ các mục dịch máy VV-0.1 với chuỗi nguồn.
-- Sửa mất ý, sai chủ thể, thuật ngữ chiến đấu/nhiệm vụ; giữ số và biến printf.
-- Bổ sung vật phẩm, kỹ năng, menu, chỉ số, NPC và lựa chọn còn tiếng Tây Ban Nha.
-- Thống nhất tên đồ/kỹ năng giữa danh sách, mô tả và lời thoại nhiệm vụ.
-- Giữ tên riêng người/quái/địa danh, tên vũ khí riêng khi phù hợp.
-- Rút gọn câu/nhãn; kiểm độ dài bằng font game và thử cảnh trong giả lập.
-- Chặn dịch nhầm chuỗi định dạng và giao thức kỹ thuật.
-- Tăng bản cài CIA, giữ Title ID 000400000F565700 và /3ds/ro3ds.
-- Giữ nguyên 32 gói content và ROMFS nhúng; không kèm save/cấu hình.
-- AM-THANH.txt hướng dẫn tạo DSP firmware trên thẻ để game khởi tạo âm thanh.
+Theo LEEME của tác giả:
+- Sửa biểu tượng kỹ năng, vật phẩm và trang bị.
+- Sửa đồ rơi Ayothaya trong sổ quái.
 
-Rà nghĩa do Codex hỗ trợ; không phải nghiệm thu của người dịch.
-Chưa kiểm mọi cảnh, toàn bộ nhiệm vụ, party, chơi hết game hoặc máy thật.
-Công cụ/catalog: https://github.com/ronvotri/ra3d
+Đối chiếu tệp thực tế:
+- 32 gói content giữ nguyên SHA256, không cần tải/chép lại.
+- File chạy thay đổi; ROMFS nhúng chỉ đổi content.index và ui/icons.t3x.
+- Giữ cả 9.022 mục Việt hóa cũ; thêm “Phi tiêu Huuma”.
+- Giữ font Việt, nhãn menu gọn và cách canh dòng từ VV-0.2.
+- CIA tăng phiên bản cài, giữ Title ID và đường dẫn save /3ds/ro3ds.
+
+Không có mã nguồn tác giả nên chưa xác minh riêng từng sửa lỗi trong mã máy.
+Chưa chơi hết game hoặc kiểm trên máy thật; xem KIEM-TRA.json để biết phạm vi.

@@ -1,0 +1,21 @@
+{
+  "source_sha256": "12d0cdc551575523968816e0eb232674eb22171e5d564253822f25e34ab2da8b",
+  "catalog_sha256": "cb5daadc71cbe3339c0d09d240eec9efef55175aa7537a2d14c458b194897c5e",
+  "catalog_entries": 9023,
+  "changed_strings": 8992,
+  "redirected_references": 15099,
+  "missing_source_ids": 0,
+  "missing_font_codepoints": [],
+  "unreviewed_machine_draft_markers": 0,
+  "translators": {
+    "Votri Valley": 446,
+    "Votri Valley / Codex editorial": 8577
+  },
+  "printf_numeric_nfc_relocation_checks": "passed",
+  "romfs_unchanged": true,
+  "max_unbroken_word_advance_font_units": 310,
+  "layout_limit": "Font-unit measurement only; engine scale and boxes vary. Not full screen wrapping validation.",
+  "source_editorial_review": "Codex-assisted; not human acceptance",
+  "full_playthrough": false,
+  "hardware_tested": false
+}

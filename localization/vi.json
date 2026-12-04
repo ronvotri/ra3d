@@ -2,7 +2,7 @@
   "schema": 1,
   "credit": "Việt hóa bởi Votri Valley",
   "translation_status": "All prior MT entries source-reviewed by Codex; expanded UI/items/skills; full scene and hardware validation pending",
-  "source_version": "0.128",
+  "source_version": "0.129.1",
   "author_locale_pairs": 2839,
   "strings": [
     {
@@ -902,10 +902,10 @@
     },
     {
       "id": "885fd3041d12884b56119a71af7e84e4ad73261a7232419852d00c134dd10c05",
-      "translation": "Trang bị",
+      "translation": "Mặc",
       "status": "translated",
       "translator": "Votri Valley",
-      "context": "Manual UI/glossary pass; native layout QA pending"
+      "context": "Compact equipment sidebar/action label"
     },
     {
       "id": "048cb0a340e5e54a7833ae8e933c5d7248fde422c92ec8ca5484cd1eeb2cc1c7",
@@ -916,10 +916,10 @@
     },
     {
       "id": "82ed3d66abc8fb7f7565cc6f99c971101d78545886d7e9d197bfaf8dbca6ba2b",
-      "translation": "Trang bị",
+      "translation": "Mặc",
       "status": "translated",
       "translator": "Votri Valley",
-      "context": "Manual UI/glossary pass; native layout QA pending"
+      "context": "Compact equipment sidebar/action label"
     },
     {
       "id": "4543c883301ab0ca4fe7a4a8cf7d0146aed15f9c5079e31aa9b81bd5c02972cd",
@@ -65932,7 +65932,14 @@
       "status": "translated",
       "translator": "Votri Valley / Codex editorial",
       "context": "Native job skill tab"
+    },
+    {
+      "id": "7c4c0ca9f783a644242f18346cf53c5966c3d1f5ad869ed682bd81bb7ab89053",
+      "translation": "Phi tiêu Huuma",
+      "status": "reviewed",
+      "translator": "Votri Valley / Codex editorial",
+      "context": "New 0.129.1 weapon type label; source inspected"
     }
   ],
-  "revision": "VV-0.2-EDITORIAL"
+  "revision": "VV-0.3-ICONS"
 }

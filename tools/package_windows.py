@@ -15,7 +15,7 @@ def main():
  shutil.copy2(ROOT/'THIRD-PARTY.md',out/'GHI-CONG.txt')
  shutil.copy2(a.tools/'makerom-source.zip',out/'MAKEROM-SOURCE.zip')
  shutil.copy2(ROOT/'docs/HUONG-DAN-WINDOWS.txt',out/'HUONG-DAN.txt')
- (out/'GOC').mkdir();(out/'GOC/BO-FILE-GOC-VAO-DAY.txt').write_text('Bo ro3ds.3dsx GOC cua RO 3DS 0.128 vao thu muc nay.\n')
+ (out/'GOC').mkdir();(out/'GOC/BO-FILE-GOC-VAO-DAY.txt').write_text('Bo ro3ds.3dsx GOC cua RO 3DS 0.129.1 vao thu muc nay.\n')
  (out/'bin').mkdir()
  for name in ('cxitool.exe','makerom.exe'):shutil.copy2(a.tools/name,out/'bin'/name)
  with zipfile.ZipFile(a.python) as z:z.extractall(out/'runtime')
