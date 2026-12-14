@@ -1,3 +1,9 @@
+# RO3DS 0.135 / VV-0.5
+
+Run tools/audit_locale.py on the original supported binary, then tools/audit_catalog.py and the unit tests before building. Inspect metadata/validation-vv05.json for the tested scope. The private full ZIP is RO3DS-0.135-VV05-VIET-HOA-DAY-DU.zip. The 32 content files remain those of 0.135. Keep saves private. Machine-assisted translations still need contextual review on device.
+
+## Previous builds
+
 # RO3DS 0.135 / VV-0.4 • 2026-12-15
 
 Use work/source-originals/ro3ds-0.135.3dsx from the parent directory, with 32 matching 0.135 packages. The old content sets are retired. See metadata/validation-vv04.json and docs/LOG-CAP-NHAT.txt. The locale table now has 5931 pairs. Coverage is partial. Retain the previous catalog in Git history. Preserve Title ID and user data. Only the private full ZIP is delivered locally.

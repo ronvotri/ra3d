@@ -1,9 +1,10 @@
-﻿RAGNAROK 0.135 • Việt hóa bởi Votri Valley • VV-0.4
+﻿RAGNAROK 0.135 • VV-0.5 • Việt hóa bởi Votri Valley
 
-1. Sao lưu toàn bộ 3ds/ro3ds nếu đã chơi.
-2. Giải nén ZIP. Nếu cập nhật, thay riêng thư mục 3ds/ro3ds/content bằng bản mới.
-3. Chép 3ds và cia vào gốc thẻ, chọn ghi đè. Giữ nguyên các tệp .sav và .cfg.
-4. Trong FBI chọn SD > cia > RO3DS-VotriValley.cia > Install CIA.
-5. Mở RO 3DS Viet hoa trên HOME. Không cần gỡ bản cũ.
+1. Sao lưu 3ds/ro3ds nếu đã chơi. Giải nén ZIP.
+2. Cài mới hoặc từ 0.129.1, chép 3ds và cia vào gốc thẻ.
+   Nếu từ 0.129.1, thay riêng thư mục content cũ bằng content mới.
+   Nếu đã có 0.135 VV-0.4, chỉ chép cia và 3ds/ro3ds/ro3ds.3dsx.
+3. Trong FBI chọn SD > cia > RO3DS-VotriValley.cia > Install CIA.
+4. Mở RO 3DS Viet hoa trên HOME.
 
-Một số nội dung mới chưa có tiếng Việt. Chưa kiểm trên máy thật.
+Không gỡ bản cũ. Giữ nguyên .sav và .cfg.

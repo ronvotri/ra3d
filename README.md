@@ -2,9 +2,9 @@
 
 Bộ CIA và công cụ áp Việt hóa cho RO 3DS 0.135 do người dùng cung cấp. Tác giả chỉ chia sẻ binary; repository không có mã nguồn engine, game hoặc gói content.
 
-VV-0.4 giữ 8.964 mục cũ và thêm 1.897 mục. Còn 1.765 cặp ngôn ngữ chưa khớp bản dịch cùng một số chuỗi rời. Đã thử cài đè và khởi động bằng Azahar. Chưa thử máy thật hoặc chơi hết.
+VV-0.5 bổ sung 6.146 mục. Bảng ngôn ngữ đã đủ 5.931 cặp và có 5.514 mục rời. Đã rà kỹ năng, vật phẩm, câu hỏi và hội thoại. Có 2.303 mục mới dùng dịch máy qua kiểm tra tự động. Chưa duyệt tay mọi câu hoặc thử hết khung thoại. Đã kiểm cài đè và khởi động trên Azahar, chưa thử máy thật.
 
-Cần bộ content 0.135 vì 17/32 gói đã thay đổi. Sao lưu save trước khi cập nhật.
+Nếu đã có 0.135 VV-0.4, giữ lại content và save, thay 3DSX rồi cài đè CIA. Từ 0.129.1 cần thay cả content.
 
 ## Cài và build
 
@@ -20,6 +20,6 @@ Builder mặc định chỉ nhận SHA256 của 0.135 đã kiểm. Bản game m�
 
 Chuỗi UTF-8 được đặt sau BSS gốc, chỉ thay relocation thật; giữ ROMFS nhúng và 32 gói content. Font DejaVu riêng nạp vào linear memory, không đổi font hệ thống/NAND. Không cam kết mọi update của tác giả giữ binary tương thích.
 
-**Việt hóa bởi Votri Valley**. Ragnarok và game/tài nguyên gốc thuộc các tác giả/chủ sở hữu tương ứng. Dự án không chính thức. Xem metadata/validation-vv04.json để biết giới hạn kiểm thử.
+**Việt hóa bởi Votri Valley**. Ragnarok và game/tài nguyên gốc thuộc các tác giả/chủ sở hữu tương ứng. Dự án không chính thức. Xem metadata/validation-vv05.json để biết giới hạn kiểm thử.
 
 Bộ chơi hiện hành nằm tại ../3ds và ../cia. Binary gốc được giữ riêng tại ../work/source-originals; chỉ giữ content bản hiện hành. Xem docs/LOG-CAP-NHAT.txt cho log 0.135.

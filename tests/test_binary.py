@@ -37,6 +37,9 @@ class RelocationSafety(unittest.TestCase):
   self.assertEqual(format_tokens('30 % against Ghost'),[])
   self.assertEqual(format_tokens('Dano +40% a Holy'),[])
   self.assertEqual(format_tokens('Item %s: %u%%'),['%s','%u','%%'])
+ def test_spanish_percentage_and_immunity(self):
+  self.assertEqual(format_tokens('DEF +15% e inmunidad'),[])
+  self.assertEqual(format_tokens('value % e'),['% e'])
  def test_changed_numeric_effect_is_rejected(self):
   with self.assertRaisesRegex(ValueError,'Numeric'):Binary(fixture('Gain 5 ATK')).apply(catalog('Gain 5 ATK','Tăng 6 ATK'))
  def test_content_signature_cannot_be_translated(self):

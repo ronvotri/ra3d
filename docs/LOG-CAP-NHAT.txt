@@ -1,15 +1,10 @@
-﻿RAGNAROK 0.135 • VV-0.4 • 15/12/2026
+﻿RAGNAROK 0.135 • VV-0.5 • 15/12/2026
 Việt hóa bởi Votri Valley
 
-Tác giả ghi bản này không kèm trình tự cập nhật và dặn giữ tệp .sav.
-Các thay đổi dưới đây dựa trên đối chiếu dữ liệu với 0.129.1.
-
-- Thay 17/32 gói content. Có thêm 51 tệp bản đồ .rmap, 139 tệp âm thanh .pcm, hình nhân vật và trang bị.
-- Trong game có thêm 162 ảnh vật phẩm, 40 ảnh thẻ, 31 tệp hiệu ứng kỹ năng. Các tệp biểu tượng, chân dung hội thoại và hiệu ứng trạng thái đã đổi.
-- Có dữ liệu mới về Du đãng, Hiền giả, Giả kim sư, Nhạc công, Vũ công, Võ tăng, sinh thể, tổ đội, quầy hàng và chỉnh âm lượng.
-- Giữ 8.964 mục dịch cũ, 59 mục không còn khớp. Bổ sung 1.897 mục, gồm menu, nhãn kỹ năng, thẻ và bản dịch dùng lại qua bảng ngôn ngữ.
-- Còn 1.765 cặp trong bảng ngôn ngữ chưa khớp bản dịch, ngoài ra còn chuỗi rời. Một số hội thoại, vật phẩm và kỹ năng mới còn tiếng gốc.
-- CIA phiên bản cài 4, giữ Title ID 000400000F565700 và đường dẫn /3ds/ro3ds.
-- Kiểm tra font, định dạng, số và tham chiếu đạt. Chưa thử máy thật, chơi hết hoặc xác nhận âm thanh.
-
-Cần cả content mới và CIA. Gói không chứa save hoặc cấu hình cá nhân.
+- Bổ sung 1.765 cặp còn thiếu và 9 mục còn thiếu ở một phía của bảng ngôn ngữ.
+- Đủ 5.931 cặp. Bổ sung 2.642 mục rời, gồm 541 câu thoại của quái, tên đồ, kỹ năng, câu hỏi và hướng dẫn nhiệm vụ.
+- Tổng cộng 17.007 mục, trong đó 16.869 chuỗi có thay đổi. Giữ tên riêng, mã kỹ thuật, ký hiệu chỉ số và câu đố ghép chữ khi cần.
+- Đã chỉnh thuật ngữ, rút gọn nhãn, kiểm số khe của 452 tên vật phẩm và đo độ rộng bằng font game. Game tự xuống dòng theo khung.
+- Trong các mục mới có 2.303 mục dịch máy qua kiểm tra tự động. Chưa duyệt tay mọi câu hoặc xem hết các khung thoại.
+- 11 kiểm thử đạt. Đã kiểm font, số liệu, biến định dạng, địa chỉ chuỗi, ROMFS, cài đè và khởi động trên Azahar. Hai save thử giữ nguyên mã SHA-256. Chưa thử máy thật hoặc chơi hết.
+- CIA phiên bản cài 5, Title ID 000400000F565700. Dùng lại 32 gói content của 0.135. Không kèm save.
