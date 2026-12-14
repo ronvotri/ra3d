@@ -1,0 +1,71 @@
+{
+  "version": "RO3DS-0.135-VV-0.4",
+  "source_sha256": "6c68b2f7bd267c6e6801533e5768c1937d049007f7a20dda2ff14281b13d8188",
+  "catalog_sha256": "238fb83186dd61b06b8cf62fef0cc98b0fd8160ad0e24cb20a5ff786319802e0",
+  "text": {
+    "source_sha256": "6c68b2f7bd267c6e6801533e5768c1937d049007f7a20dda2ff14281b13d8188",
+    "target_sha256": "2e50a3d3772681ad3991b52f22fbe7b2986bece0154310ae411a46ac858114b7",
+    "translated_strings": 10830,
+    "redirected_references": 19483,
+    "missing_catalog_ids": [],
+    "pool_bytes": 268468,
+    "original_bss_bytes": 353728,
+    "romfs_unchanged": true,
+    "icon_unchanged": true,
+    "relocation_strategy": "materialize original BSS, append pool beyond original BSS end, redirect only typed relocation entries",
+    "hardware_tested": false
+  },
+  "font": {
+    "source_sha256": "2e50a3d3772681ad3991b52f22fbe7b2986bece0154310ae411a46ac858114b7",
+    "target_sha256": "d50d33434bb25ff4d65895c7209325689785992f9a8fe75cee6728837c5f0906",
+    "font_sha256": "a17584398e6671c58f21e7e3b9dc4f456f8c39fddd5fa06e64408c7674ca1e23",
+    "font_bytes": 526640,
+    "font_ensure_offset": 3966240,
+    "linear_allocator_offset": 3959420,
+    "matched_function_fingerprint": "d817110124fcc9b4f70f041d07a6c0c34b66d8101fc1dc0c4f1bb32e7b025526",
+    "gpu_linear_font_allocation": true,
+    "system_font_or_nand_modified": false,
+    "romfs_unchanged": true,
+    "hardware_tested": false
+  },
+  "icon_metadata_updated": true,
+  "artifacts": [
+    {
+      "file": "RO3DS-VotriValley.cia",
+      "size": 60979648,
+      "sha256": "d2ea9c839d935be79cb2d741942351fb825946cbde605800a116ac511fb80396",
+      "title_id": "000400000F565700",
+      "content_size": 60950016
+    },
+    {
+      "file": "3ds/ro3ds/ro3ds.3dsx",
+      "size": 65175476,
+      "sha256": "9d5ba26cd63cb869c1a112c4ad655ba1ae25f0aa5f93037ea15545a1e3e958b6"
+    }
+  ],
+  "input_untouched": true,
+  "romfs_unchanged": true,
+  "save_settings_path": "/3ds/ro3ds",
+  "save_settings_included": false,
+  "hardware_tested": false,
+  "fully_reviewed": false,
+  "source_text_editorial_review": false,
+  "audio_requires_sd_dsp_firmware": true,
+  "date": "2026-12-15",
+  "retained": 8964,
+  "removed_source_ids": 59,
+  "new_entries": 1897,
+  "unmatched_locale_pairs": 1765,
+  "external_changed": 17,
+  "external_unchanged": 15,
+  "embedded_added": 262,
+  "embedded_removed": 6,
+  "embedded_changed": 8,
+  "tests_passed": 10,
+  "azahar_install_over_previous": true,
+  "installed_cxi_verified": true,
+  "boot_log_title_id": "000400000F565700",
+  "qa_save_hashes_unchanged": true,
+  "gameplay_tested": false,
+  "audio_verified": false
+}

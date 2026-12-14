@@ -1,16 +1,15 @@
-RAGNAROK 0.129.1 - VV-0.3 - 04/12/2026
+﻿RAGNAROK 0.135 • VV-0.4 • 15/12/2026
 Việt hóa bởi Votri Valley
 
-Theo LEEME của tác giả:
-- Sửa biểu tượng kỹ năng, vật phẩm và trang bị.
-- Sửa đồ rơi Ayothaya trong sổ quái.
+Tác giả ghi bản này không kèm trình tự cập nhật và dặn giữ tệp .sav.
+Các thay đổi dưới đây dựa trên đối chiếu dữ liệu với 0.129.1.
 
-Đối chiếu tệp thực tế:
-- 32 gói content giữ nguyên SHA256, không cần tải/chép lại.
-- File chạy thay đổi; ROMFS nhúng chỉ đổi content.index và ui/icons.t3x.
-- Giữ cả 9.022 mục Việt hóa cũ; thêm “Phi tiêu Huuma”.
-- Giữ font Việt, nhãn menu gọn và cách canh dòng từ VV-0.2.
-- CIA tăng phiên bản cài, giữ Title ID và đường dẫn save /3ds/ro3ds.
+- Thay 17/32 gói content. Có thêm 51 tệp bản đồ .rmap, 139 tệp âm thanh .pcm, hình nhân vật và trang bị.
+- Trong game có thêm 162 ảnh vật phẩm, 40 ảnh thẻ, 31 tệp hiệu ứng kỹ năng. Các tệp biểu tượng, chân dung hội thoại và hiệu ứng trạng thái đã đổi.
+- Có dữ liệu mới về Du đãng, Hiền giả, Giả kim sư, Nhạc công, Vũ công, Võ tăng, sinh thể, tổ đội, quầy hàng và chỉnh âm lượng.
+- Giữ 8.964 mục dịch cũ, 59 mục không còn khớp. Bổ sung 1.897 mục, gồm menu, nhãn kỹ năng, thẻ và bản dịch dùng lại qua bảng ngôn ngữ.
+- Còn 1.765 cặp trong bảng ngôn ngữ chưa khớp bản dịch, ngoài ra còn chuỗi rời. Một số hội thoại, vật phẩm và kỹ năng mới còn tiếng gốc.
+- CIA phiên bản cài 4, giữ Title ID 000400000F565700 và đường dẫn /3ds/ro3ds.
+- Kiểm tra font, định dạng, số và tham chiếu đạt. Chưa thử máy thật, chơi hết hoặc xác nhận âm thanh.
 
-Không có mã nguồn tác giả nên chưa xác minh riêng từng sửa lỗi trong mã máy.
-Chưa chơi hết game hoặc kiểm trên máy thật; xem KIEM-TRA.json để biết phạm vi.
+Cần cả content mới và CIA. Gói không chứa save hoặc cấu hình cá nhân.

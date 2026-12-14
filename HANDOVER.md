@@ -1,3 +1,9 @@
+# RO3DS 0.135 / VV-0.4 • 2026-12-15
+
+Use work/source-originals/ro3ds-0.135.3dsx from the parent directory, with 32 matching 0.135 packages. The old content sets are retired. See metadata/validation-vv04.json and docs/LOG-CAP-NHAT.txt. The locale table now has 5931 pairs. Coverage is partial. Retain the previous catalog in Git history. Preserve Title ID and user data. Only the private full ZIP is delivered locally.
+
+## Historical notes
+
 # RO3DS 0.129.1 / VV-0.3 — 2026-12-04
 
 Updated at owner's request from private 0.128 to 0.129.1. Author LEEME says skill/item/equipment icon fix and Ayothaya bestiary drop fix. All 32 external content packages are byte-identical. Embedded ROMFS changes only content.index and ui/icons.t3x (2,369 other files identical). No engine source; not every claimed fix independently exercised.
